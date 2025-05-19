@@ -40,8 +40,8 @@ const ContactIntro: React.FC = () => {
         {
             title: 'Can I customize the services I receive?',
             content:
-            'Absolutely! We offer fully customizable FBA automation packages to meet your specific needs, whether you’re just starting out or looking to scale an existing store.',        },
-        
+            'Absolutely! We offer fully customizable FBA automation packages to meet your specific needs, whether you are just starting out or looking to scale an existing store.',        },
+
     ];
   return (
     <>
@@ -297,3 +297,7 @@ const ContactIntro: React.FC = () => {
 };
 
       export default ContactIntro;
+
+
+
+
