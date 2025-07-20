@@ -347,7 +347,7 @@ const ContactForm: React.FC = () => {
                   onChange={handleInputChange}
                   className="mr-2 accent-[#F7A51E]"
                 />
-                I Consent to Receive SMS Notifications, Alerts & Occasional Marketing Communication from company. Message frequency varies. Message & data rates may apply. Text HELP to (XXX) XXX-XXXX for assistance. You can reply STOP to unsubscribe at any time.
+                I Consent to Receive SMS Notifications, Alerts & Occasional Marketing Communication from company. Message frequency varies. Message & data rates may apply. Text HELP to (XXX) XXX-XXXX for assistance. You can reply STOP to unsubscribe at any time
               </label>
               {errors.agreeSMS && <p className="text-sm text-red-600 mt-1">{errors.agreeSMS}</p>}
             </div>
