@@ -332,7 +332,7 @@ const ContactForm: React.FC = () => {
                   onChange={handleInputChange}
                   className="mr-2 accent-[#F7A51E]"
                 />
-                I agree to receive promotional calls or messages via phone/WhatsApp from End to End Digitals LLC. Opt-out anytime.
+                I agree to receive promotional calls or messages via phone/WhatsApp from Cartup Inn LLC. Opt-out anytime.
               </label>
               {errors.agreePromotional && <p className="text-sm text-red-600 mt-1">{errors.agreePromotional}</p>}
             </div>
